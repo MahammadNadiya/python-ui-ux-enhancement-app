@@ -1,7 +1,9 @@
 # FOSSEE Workshop Booking Redesign
 
 A modern, high-performance, and accessible workshop booking interface built with React and Tailwind CSS. This project is a redesign of the original [FOSSEE Workshop Booking](https://github.com/FOSSEE/workshop_booking) interface, focusing on mobile-first user experience and modern design principles.
+
 #open link:https://python-ui-ux-enhancement-app.vercel.app/
+
 ## 🎯 Core Objectives
 
 - **Improve readability and navigation on small screens.**
